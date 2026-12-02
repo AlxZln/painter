@@ -7,6 +7,7 @@ import {
 } from 'vue-router'
 
 import routes from './routes.js'
+import { mapWindowName } from './mapWindow.js'
 
 /*
  * If not building with SSR mode, you can
@@ -34,5 +35,8 @@ export default defineRouter((/* { store, ssrContext } */) => {
     history: createHistory(import.meta.env.QUASAR_VUE_ROUTER_BASE),
   })
 
+  if (import.meta.env.QUASAR_CLIENT && window.name === mapWindowName) {
+    Router.beforeEach((to) => to.path === '/map' || { path: '/map', replace: true })
+  }
   return Router
 })

@@ -7,6 +7,7 @@ const routes = [
       { path: 'second', component: () => import('@/pages/SecondPage.vue') },
     ],
   },
+  { path: '/map', component: () => import('@/pages/SectionMapPage.vue') },
 
   // Always leave this as last one,
   // but you can also remove it
