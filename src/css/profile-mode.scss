@@ -1,0 +1,21 @@
+.drawing-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px;
+  border-bottom: 1px solid var(--wb-border);
+}
+
+.profile-window {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.profile-content {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}

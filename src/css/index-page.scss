@@ -1,0 +1,42 @@
+.launcher-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+
+  [role='alert'] {
+    flex-basis: 100%;
+    text-align: center;
+  }
+}
+
+.well-dialog {
+  width: max-content;
+  max-width: 96vw;
+  height: 92dvh;
+  overflow: hidden;
+}
+
+.well-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--wb-border);
+  background: var(--q-secondary);
+
+  input {
+    width: 5em;
+  }
+}
+
+.well-viewport {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  padding: 6px;
+  background: var(--wb-surface);
+}

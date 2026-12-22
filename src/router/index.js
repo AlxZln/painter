@@ -7,7 +7,7 @@ import {
 } from 'vue-router'
 
 import routes from './routes.js'
-import { mapWindowName } from './mapWindow.js'
+import { mapWindowName } from '@/components/map/mapWindow'
 
 /*
  * If not building with SSR mode, you can
@@ -25,7 +25,7 @@ export default defineRouter((/* { store, ssrContext } */) => {
       ? createWebHistory
       : createWebHashHistory
 
-  const Router = createRouter({
+  const router = createRouter({
     scrollBehavior: () => ({ left: 0, top: 0 }),
     routes,
 
@@ -34,9 +34,8 @@ export default defineRouter((/* { store, ssrContext } */) => {
     // quasar.conf.js -> build -> publicPath
     history: createHistory(import.meta.env.QUASAR_VUE_ROUTER_BASE),
   })
-
   if (import.meta.env.QUASAR_CLIENT && window.name === mapWindowName) {
-    Router.beforeEach((to) => to.path === '/map' || { path: '/map', replace: true })
+    router.beforeEach((to) => to.name === 'section-map' || { name: 'section-map', replace: true })
   }
-  return Router
+  return router
 })

@@ -1,0 +1,69 @@
+.profile-request {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-bottom: 1px solid var(--wb-border);
+
+  h3 {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+}
+
+.profile-request-fields,
+.profile-request-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-request-fields .workbench-field {
+  flex: 1;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+}
+
+.profile-request-actions {
+  flex-wrap: wrap;
+}
+
+.profile-request-message {
+  margin: 0;
+  color: var(--wb-muted);
+  font-size: 13px;
+}
+
+.profile-request--toolbar {
+  flex: none;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 6px 12px;
+  background: var(--q-secondary);
+
+  .profile-request-fields {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+
+  .workbench-field {
+    flex: none;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+  }
+
+  input {
+    width: 7em;
+  }
+
+  .profile-request-message {
+    flex-basis: 100%;
+  }
+}

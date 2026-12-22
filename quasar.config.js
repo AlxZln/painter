@@ -31,7 +31,7 @@ export default defineConfig((/* ctx */) => {
 
     // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file#build
     build: {
-      vueOptionsAPI: true, // TroisJS uses Options API lifecycle hooks and provide/inject.
+      vueOptionsAPI: true, // TroisJS registers its renderer and scene through Vue's Options API.
       target: {
         // browser: 'baseline-widely-available',
         // node: 'node22'

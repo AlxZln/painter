@@ -1,0 +1,39 @@
+.map-surface,
+.map-target {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+}
+
+.map-target {
+  background-color: var(--q-secondary);
+  background-image: radial-gradient(rgba($primary, 0.16) 1px, transparent 1px);
+  background-size: 18px 18px;
+  --ol-foreground-color: var(--wb-ink);
+  --ol-subtle-foreground-color: var(--wb-muted);
+
+  &.drawing {
+    cursor: crosshair;
+  }
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+.wms-status {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  z-index: 1;
+  max-width: 65%;
+  padding: 2px 6px;
+  border: 1px solid var(--wb-border);
+  border-radius: $generic-border-radius;
+  color: var(--wb-muted);
+  background: var(--wb-surface);
+  font-size: 12px;
+  pointer-events: none;
+}

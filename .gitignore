@@ -1,7 +1,8 @@
 .DS_Store
 .thumbs.db
 node_modules
-
+.agents
+skills-lock.json
 # .env files
 .env*
 

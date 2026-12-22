@@ -1,0 +1,72 @@
+.section-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 20px;
+  color: var(--wb-muted);
+  font-size: 12px;
+
+  b {
+    margin-left: 4px;
+    color: var(--wb-ink);
+  }
+}
+
+.legend {
+  padding: 8px 12px;
+}
+
+.material {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.sample,
+.material-color {
+  display: inline-flex;
+  height: 18px;
+  flex: none;
+  border: 1px solid var(--wb-border-strong);
+}
+
+.sample {
+  width: 24px;
+}
+
+.material-color {
+  width: 18px;
+}
+
+.sample img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-chart-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-width: 180px;
+}
+
+.chart {
+  flex: 1;
+  min-height: 140px;
+  position: relative;
+  overflow: auto;
+  background: var(--wb-surface);
+}
+
+// Only the visible area owns a canvas, even when both axes are enlarged twentyfold.
+.chart-window {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}

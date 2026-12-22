@@ -1,1 +1,62 @@
-// app global css
+@use 'sass:color';
+
+:root {
+  --wb-surface: white;
+  --wb-ink: #{color.mix($primary, $dark, 20%)};
+  --wb-muted: #{color.mix($dark, $secondary, 72%)};
+  --wb-border: #{color.mix($dark, white, 13%)};
+  --wb-border-strong: #{color.mix($dark, white, 43%)};
+  --wb-hover: #{color.mix($primary, white, 8%)};
+  --wb-selected: #{color.mix($accent, white, 30%)};
+  --wb-ring: #{rgba($primary, 0.25)};
+  --wb-danger-bg: #{color.mix($negative, white, 7%)};
+  accent-color: var(--q-primary);
+}
+
+body {
+  color: var(--q-dark);
+  background: var(--q-secondary);
+}
+
+::selection {
+  color: var(--q-dark);
+  background: var(--q-accent);
+}
+
+:where(button, input, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--q-primary);
+  outline-offset: 1px;
+}
+
+.workbench-field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--wb-muted);
+  font-size: 13px;
+
+  input,
+  select {
+    min-width: 0;
+    height: 32px;
+    padding: 3px 7px;
+    border: 1px solid var(--wb-border-strong);
+    border-radius: $generic-border-radius;
+    color: var(--q-dark);
+    background: var(--wb-surface);
+    font: inherit;
+  }
+}
+
+.dialog-toolbar {
+  flex: none;
+  min-height: 40px;
+  padding-inline: 14px 6px;
+
+  .q-toolbar__title {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+}

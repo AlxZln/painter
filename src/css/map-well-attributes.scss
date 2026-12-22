@@ -1,0 +1,55 @@
+.map-attributes {
+  position: absolute;
+  z-index: 2;
+  left: 10px;
+  bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  width: min(320px, calc(100% - 20px));
+  max-height: calc(100% - 54px);
+  color: var(--wb-ink);
+  background: var(--wb-surface);
+  border: 1px solid var(--wb-border-strong);
+  border-radius: 4px;
+  overflow: hidden;
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 6px 2px 10px;
+    background: var(--q-secondary);
+    border-bottom: 1px solid var(--wb-border);
+  }
+  h2,
+  h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: normal;
+  }
+}
+.attribute-body {
+  overflow: auto;
+  padding: 10px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  p,
+  ul {
+    margin: 0;
+  }
+  ul {
+    padding-left: 18px;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4px 8px;
+  }
+  dt {
+    color: var(--wb-muted);
+  }
+  dd {
+    margin: 0;
+  }
+}
